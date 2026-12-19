@@ -1,0 +1,7 @@
+flask
+gunicorn
+numpy
+pandas
+scipy
+joblib
+scikit-learn==1.6.1
